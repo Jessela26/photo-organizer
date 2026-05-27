@@ -1,0 +1,16 @@
+# Install via install.bat — see comments there for install order details.
+# Face recognition: OpenCV YuNet+SFace (ONNX, downloaded at first run ~37 MB)
+# Scene analysis:   CLIP via transformers+torch (model downloaded at first run ~600 MB)
+customtkinter>=5.2.2
+Pillow>=10.4.0
+pillow-heif>=0.15.0
+transformers>=4.44.2
+torch>=2.5.0
+torchvision>=0.20.0
+geopy>=2.4.1
+requests>=2.32.3
+numpy>=2.2.0
+opencv-python>=4.10.0.84
+tqdm>=4.66.5
+imagehash>=4.3.1
+reverse_geocoder>=1.5.1
